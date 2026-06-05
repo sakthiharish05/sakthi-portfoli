@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sakthi Harish | Portfolio</title>
+  <meta name="description" content="Sakthi Harish — B.Tech CSE student at SRM University specializing in Fullstack Development, IoT, and Machine Learning." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particles Background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Header -->
+  <header id="main-header">
+    <a href="#" class="logo">S<span>H</span></a>
+    <nav id="main-nav">
+      <a href="#home" class="active">Home</a>
+      <a href="#services">Services</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Home Section -->
+  <section class="home" id="home">
+    <div class="home-content">
+      <p class="greeting">Hello, I'm</p>
+      <h1>Sakthi <span class="gradient-text">Harish</span></h1>
+      <h3 class="typing-text">I'm a <span id="typed-text"></span><span class="cursor">|</span></h3>
+      <p class="bio">Pursuing B-Tech in CSE with IoT at SRM University, specializing in technology, machine learning, and sensor networks. Aspiring to drive business growth through actionable insights.</p>
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/sakthiharish05/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/sakthiharish05" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://twitter.com/YOUR-TWITTER" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.instagram.com/ashsus_/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      <div class="cta-group">
+        <a href="#contact" class="btn btn-primary">Hire Me</a>
+        <a href="#services" class="btn btn-outline">My Work</a>
+      </div>
+    </div>
+    <div class="home-img">
+      <div class="img-glow"></div>
+      <img src="main1.jpg" alt="Sakthi Harish" />
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <h2 class="section-title reveal-up">What I <span class="gradient-text">Do</span></h2>
+    <p class="section-subtitle reveal-up">Delivering end-to-end solutions from web to embedded systems</p>
+    <div class="service-container">
+      <div class="service-box reveal-up" style="--delay: 0.1s">
+        <div class="service-icon"><i class="fas fa-code"></i></div>
+        <h3>Web Development</h3>
+        <p>Responsive and functional websites using HTML, CSS, JS & React.</p>
+        <div class="service-link"><span>Learn More</span> <i class="fas fa-arrow-right"></i></div>
+      </div>
+      <div class="service-box reveal-up" style="--delay: 0.2s">
+        <div class="service-icon"><i class="fas fa-microchip"></i></div>
+        <h3>IoT Solutions</h3>
+        <p>Smart systems built with sensors, embedded systems and cloud integration.</p>
+        <div class="service-link"><span>Learn More</span> <i class="fas fa-arrow-right"></i></div>
+      </div>
+      <div class="service-box reveal-up" style="--delay: 0.3s">
+        <div class="service-icon"><i class="fas fa-brain"></i></div>
+        <h3>Machine Learning</h3>
+        <p>Predictive analytics and ML models for data-driven solutions.</p>
+        <div class="service-link"><span>Learn More</span> <i class="fas fa-arrow-right"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <h2 class="section-title reveal-up">My <span class="gradient-text">Skills</span></h2>
+    <p class="section-subtitle reveal-up">Technologies I work with every day</p>
+    <div class="skills-grid">
+      <div class="skill-card reveal-up" style="--delay: 0.1s">
+        <div class="skill-header">
+          <i class="fa-brands fa-html5"></i>
+          <span class="skill-name">HTML / CSS</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+      </div>
+      <div class="skill-card reveal-up" style="--delay: 0.15s">
+        <div class="skill-header">
+          <i class="fa-brands fa-js-square"></i>
+          <span class="skill-name">JavaScript / React</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+      </div>
+      <div class="skill-card reveal-up" style="--delay: 0.2s">
+        <div class="skill-header">
+          <i class="fa-brands fa-python"></i>
+          <span class="skill-name">Python / C++</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+      </div>
+      <div class="skill-card reveal-up" style="--delay: 0.25s">
+        <div class="skill-header">
+          <i class="fas fa-robot"></i>
+          <span class="skill-name">ML / TensorFlow</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+      </div>
+      <div class="skill-card reveal-up" style="--delay: 0.3s">
+        <div class="skill-header">
+          <i class="fas fa-microchip"></i>
+          <span class="skill-name">Arduino / Raspberry Pi</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div>
+      </div>
+      <div class="skill-card reveal-up" style="--delay: 0.35s">
+        <div class="skill-header">
+          <i class="fas fa-database"></i>
+          <span class="skill-name">SQL / Firebase / MongoDB</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-width="72%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="education" id="education">
+    <h2 class="section-title reveal-up">My <span class="gradient-text">Education</span></h2>
+    <p class="section-subtitle reveal-up">Academic background and achievements</p>
+    <div class="timeline">
+      <div class="timeline-item reveal-left" style="--delay: 0.1s">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2023 — 2027</span>
+          <h3>SRM University</h3>
+          <p class="timeline-role">B.Tech in CSE with IoT</p>
+          <p>Relevant Courses: Machine Learning, Data Structures, Sensor Networks, Cloud Computing</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="experience" id="experience">
+    <h2 class="section-title reveal-up">My <span class="gradient-text">Experience</span></h2>
+    <p class="section-subtitle reveal-up">Professional journey and internships</p>
+    <div class="timeline">
+      <div class="timeline-item reveal-left" style="--delay: 0.1s">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Summer 2024</span>
+          <h3>Intern — AI Developer</h3>
+          <p class="timeline-role">XYZ Tech</p>
+          <p>Built ML models to detect rodent activity patterns using IoT sensor data. Improved detection accuracy by leveraging real-time data pipelines.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2 class="section-title reveal-up">Get In <span class="gradient-text">Touch</span></h2>
+    <p class="section-subtitle reveal-up">Let's build something amazing together</p>
+    <form class="contact-form reveal-up" id="contact-form">
+      <div class="form-row">
+        <div class="form-group">
+          <input type="text" id="contact-name" placeholder=" " required />
+          <label for="contact-name">Your Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="contact-email" placeholder=" " required />
+          <label for="contact-email">Your Email</label>
+        </div>
+      </div>
+      <div class="form-group">
+        <textarea id="contact-message" placeholder=" " required></textarea>
+        <label for="contact-message">Your Message</label>
+      </div>
+      <button type="submit" class="btn btn-primary" id="contact-submit">
+        <span>Send Message</span>
+        <i class="fas fa-paper-plane"></i>
+      </button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <a href="#" class="footer-logo">Sakthi <span>Harish</span></a>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/sakthiharish05/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/sakthiharish05" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.instagram.com/ashsus_/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      <p class="footer-copy">&copy; 2024 Sakthi Harish. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-top button -->
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script>
+    // ── Typing Animation ──
+    const words = ["Fullstack Developer", "IoT Engineer", "ML Enthusiast"];
+    let wordIndex = 0, charIndex = 0, isDeleting = false;
+    const typedEl = document.getElementById("typed-text");
+
+    function typeLoop() {
+      const current = words[wordIndex];
+      typedEl.textContent = current.substring(0, charIndex);
+
+      if (!isDeleting && charIndex < current.length) {
+        charIndex++;
+        setTimeout(typeLoop, 80);
+      } else if (isDeleting && charIndex > 0) {
+        charIndex--;
+        setTimeout(typeLoop, 40);
+      } else if (!isDeleting) {
+        isDeleting = true;
+        setTimeout(typeLoop, 1800);
+      } else {
+        isDeleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        setTimeout(typeLoop, 400);
+      }
+    }
+    typeLoop();
+
+    // ── Header shrink on scroll ──
+    const header = document.getElementById("main-header");
+    const scrollTopBtn = document.getElementById("scroll-top");
+    window.addEventListener("scroll", () => {
+      header.classList.toggle("scrolled", window.scrollY > 80);
+      scrollTopBtn.classList.toggle("visible", window.scrollY > 400);
+    });
+
+    scrollTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // ── Active nav link ──
+    const sections = document.querySelectorAll("section");
+    const navLinks = document.querySelectorAll("nav a");
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 200) current = s.getAttribute("id");
+      });
+      navLinks.forEach(a => {
+        a.classList.remove("active");
+        if (a.getAttribute("href") === "#" + current) a.classList.add("active");
+      });
+    });
+
+    // ── Mobile menu toggle ──
+    const menuToggle = document.getElementById("menu-toggle");
+    const nav = document.getElementById("main-nav");
+    menuToggle.addEventListener("click", () => {
+      menuToggle.classList.toggle("open");
+      nav.classList.toggle("open");
+    });
+    nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+      menuToggle.classList.remove("open");
+      nav.classList.remove("open");
+    }));
+
+    // ── Scroll Reveal ──
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("visible"); });
+    }, { threshold: 0.15 });
+    document.querySelectorAll(".reveal-up, .reveal-left").forEach(el => observer.observe(el));
+
+    // ── Skill bar animation ──
+    const skillObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.width = e.target.dataset.width;
+        }
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll(".skill-fill").forEach(el => skillObserver.observe(el));
+
+    // ── Particles Background ──
+    const canvas = document.getElementById("particles-canvas");
+    const ctx = canvas.getContext("2d");
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resizeCanvas();
+    window.addEventListener("resize", resizeCanvas);
+
+    class Particle {
+      constructor() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.size = Math.random() * 2 + 0.5;
+        this.speedX = (Math.random() - 0.5) * 0.5;
+        this.speedY = (Math.random() - 0.5) * 0.5;
+        this.opacity = Math.random() * 0.5 + 0.1;
+      }
+      update() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+        if (this.x > canvas.width) this.x = 0;
+        if (this.x < 0) this.x = canvas.width;
+        if (this.y > canvas.height) this.y = 0;
+        if (this.y < 0) this.y = canvas.height;
+      }
+      draw() {
+        ctx.fillStyle = `rgba(99, 102, 241, ${this.opacity})`;
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    function initParticles() {
+      particles = [];
+      const count = Math.min(80, Math.floor(canvas.width * canvas.height / 15000));
+      for (let i = 0; i < count; i++) particles.push(new Particle());
+    }
+    initParticles();
+
+    function connectParticles() {
+      for (let a = 0; a < particles.length; a++) {
+        for (let b = a + 1; b < particles.length; b++) {
+          const dx = particles[a].x - particles[b].x;
+          const dy = particles[a].y - particles[b].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist < 150) {
+            ctx.strokeStyle = `rgba(99, 102, 241, ${0.08 * (1 - dist / 150)})`;
+            ctx.lineWidth = 0.5;
+            ctx.beginPath();
+            ctx.moveTo(particles[a].x, particles[a].y);
+            ctx.lineTo(particles[b].x, particles[b].y);
+            ctx.stroke();
+          }
+        }
+      }
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach(p => { p.update(); p.draw(); });
+      connectParticles();
+      requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+
+    // ── Contact form (prevent default) ──
+    document.getElementById("contact-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const btn = document.getElementById("contact-submit");
+      btn.innerHTML = '<span>Sent!</span> <i class="fas fa-check"></i>';
+      btn.style.pointerEvents = "none";
+      setTimeout(() => {
+        btn.innerHTML = '<span>Send Message</span> <i class="fas fa-paper-plane"></i>';
+        btn.style.pointerEvents = "";
+        e.target.reset();
+      }, 2500);
+    });
+  </script>
+
+</body>
+</html>
